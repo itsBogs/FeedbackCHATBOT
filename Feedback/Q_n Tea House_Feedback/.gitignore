@@ -1,0 +1,28 @@
+# CRITICAL: Never commit sensitive blockchain configuration!
+blockchain/blockchain_config.php
+
+# Environment-specific configuration
+*.env
+.env.local
+
+# Private keys (additional safety)
+*.pem
+*.key
+*_private_key*
+
+# Composer (if you add web3.php later)
+/vendor/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+error_log
